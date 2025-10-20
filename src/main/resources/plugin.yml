@@ -1,0 +1,4 @@
+name: BimuluAPI
+version: '1.0'
+main: dk.bimulu.survival.bimuluAPI.API
+api-version: '1.21'
